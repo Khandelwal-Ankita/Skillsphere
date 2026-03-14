@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="dashboard-container">
+    <h1>Welcome, <span id="user-name">User</span>!</h1>
+    <p><strong>Credit Balance:</strong> <span id="credit-balance">Loading...</span></p>
+
+    <h2>Recent Exchanges</h2>
+    <ul id="exchange-list"></ul>
+
+    <nav>
+        <a href="/skills.html">Browse Skills</a> |
+        <a href="/request.html">Create Request</a> |
+        <a href="/credits.html">Credit History</a> |
+        <a href="/review-history.html">Review History</a> |
+
+        <a href="/review.html">Leave Review</a>
+    </nav>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
